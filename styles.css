@@ -1,1 +1,37 @@
 /* your code */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+    margin: 0;
+    padding: 45px 55px;
+    font-family: 'Poppins', sans-serif;
+    color: #444444;
+}
+
+/* The wrapper gives the rounded corners */
+.table-box {
+    border: 1px solid #dddddd;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 16px;
+    text-align: left;
+}
+
+thead {
+    background-color: #22598f;
+    color: #ffffff;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #dddddd;
+}
